@@ -1,0 +1,23 @@
+### show all books
+GET http://localhost:3000/books
+
+### add new book
+POST http://localhost:3000/books
+Content-Type: application/json
+
+{
+    "id":2,
+"title":"Fight Club",
+"author":"Chuck Norris"
+}
+### edit a particular book
+PUT http://localhost:3000/books/2
+Content-Type: application/json
+
+ {
+    "title": "Fight Love",
+    "author": "Jane Doe"
+  }
+
+### delete a book
+DELETE http://localhost:3000/books/1
